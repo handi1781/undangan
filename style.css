@@ -1,0 +1,337 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#faf6f2;
+    color:#444;
+    line-height:1.6;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+    position:relative;
+    overflow:hidden;
+}
+
+/* Dekorasi */
+
+.header-decoration{
+    position:absolute;
+    top:0;
+    width:180px;
+    height:280px;
+    background:linear-gradient(
+        90deg,
+        #e8d8b5 0%,
+        #f7f1e5 20%,
+        #dbc39a 40%,
+        #f7f1e5 60%,
+        #dbc39a 80%,
+        #e8d8b5 100%
+    );
+    border-radius:0 0 120px 120px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+/* Gorden kiri */
+.header-decoration.left{
+    left:-60px;
+    transform:rotate(8deg);
+}
+
+/* Gorden kanan */
+.header-decoration.right{
+    right:-60px;
+    transform:rotate(-8deg);
+}
+
+.header-decoration::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            rgba(255,255,255,.25) 0px,
+            rgba(255,255,255,.25) 10px,
+            transparent 10px,
+            transparent 24px
+        );
+    border-radius:inherit;
+}
+
+.header-decoration::after{
+    content:"";
+    position:absolute;
+    top:110px;
+    left:50%;
+    transform:translateX(-50%);
+    width:12px;
+    height:40px;
+    background:#b88955;
+    border-radius:10px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    width:100%;
+    max-width:520px;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(8px);
+    padding:45px 30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.10);
+}
+
+.card small{
+    letter-spacing:4px;
+    color:#777;
+}
+
+.card h1{
+    font-family:'Playfair Display',serif;
+    font-size:52px;
+    margin:20px 0;
+}
+
+.card span{
+    color:#c59d5f;
+}
+
+.card h2{
+    margin-top:8px;
+}
+
+button{
+    margin-top:25px;
+    padding:14px 35px;
+    border:none;
+    border-radius:50px;
+    background:#b88955;
+    color:#fff;
+    cursor:pointer;
+    font-size:16px;
+    font-family:'Poppins', sans-serif;
+    font-weight:500;
+    letter-spacing:.5px;
+    transition:all .3s ease;
+}
+
+button:hover{
+    background:#9f7848;
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(184,137,85,.3);
+}
+
+/* =========================
+   COUNTDOWN
+========================= */
+
+.countdown{
+    padding:20px 20px;
+    text-align:center;
+}
+
+.timer{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.timer div{
+    width:95px;
+    padding:18px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.timer h3{
+    font-size:30px;
+    color:#b88955;
+}
+
+.timer p{
+    font-size:14px;
+}
+
+/* =========================
+   FOTO
+========================= */
+
+.foto{
+    display:flex;
+    justify-content:center;
+    margin:20px 0;
+}
+
+.foto-pasangan{
+    width:180px;
+    max-width:100%;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.foto-pasangan:hover{
+    transform:scale(1.03);
+}
+
+.caption{
+    margin-top:12px;
+    font-size:14px;
+    color:#666;
+    font-style:italic;
+    text-align:center;
+}
+
+/* =========================
+   DETAIL ACARA
+========================= */
+
+.detail{
+    padding:30px 20px 50px;
+    text-align:center;
+}
+
+.detail h2{
+    margin-bottom:20px;
+}
+
+.box{
+    width:100%;
+    max-width:420px;
+    margin:auto;
+    padding:30px;
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.box hr{
+    margin:25px 0;
+    border:none;
+    border-top:1px solid #eee;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer{
+    position:relative;
+    padding:50px 20px;
+    background:#faf6f2;
+    text-align:center;
+    overflow:hidden;
+}
+
+.footer-content{
+    max-width:600px;
+    margin:auto;
+}
+
+.footer h3{
+    font-family:'Playfair Display',serif;
+    color:#b88955;
+    margin-bottom:10px;
+}
+
+.footer small{
+    color:#888;
+}
+
+/* Dekorasi Footer */
+
+.flower{
+    position:absolute;
+    font-size:65px;
+    opacity:.15;
+}
+
+.footer .left{
+    left:20px;
+    bottom:20px;
+    transform:rotate(-20deg);
+}
+
+.footer .right{
+    right:20px;
+    top:20px;
+    transform:rotate(20deg);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:768px){
+
+    .hero{
+        padding:25px 15px;
+    }
+
+    .card{
+        padding:35px 20px;
+    }
+
+    .card h1{
+        font-size:40px;
+    }
+
+    .timer{
+        gap:10px;
+    }
+
+    .timer div{
+        width:75px;
+        padding:15px 10px;
+    }
+
+    .timer h3{
+        font-size:24px;
+    }
+
+    .foto-pasangan{
+        width:150px;
+    }
+
+    .box{
+        padding:22px;
+    }
+
+    button{
+        width:100%;
+    }
+
+    .header-decoration{
+        width:120px;
+        height:120px;
+    }
+
+    .flower{
+        font-size:45px;
+    }
+}
